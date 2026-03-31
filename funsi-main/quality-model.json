@@ -1,0 +1,21 @@
+{
+    "loc": [-0.000125, -0.0025, 1],
+    "lloc": [-0.0005, -0.005, 1],
+    "commentDensity": [-11.11111111, 6.66666667, 0],
+    "cyclomaticComplexity": [-0.0072916667, 0.0041666667, 1],
+    "nestingLevel": [-0.015625, 0, 1],
+    "nestingLevelNLE": [-0.02777777778, 0, 1],
+    "ad": [-1.2, 2.2, 0],
+    "halstead_n1": [-0.0025, 0, 1],
+    "halstead_n2": [-0.000625, 0, 1],
+    "halstead_N1": [-0.00015625, 0, 1],
+    "halstead_N2": [-0.00015625, 0, 1],
+    "halstead_length": [-0.00006944444444, 0, 1],
+    "halstead_vocabulary": [-0.000625, 0, 1],
+    "halstead_volume": [-0.000004, 0, 1],
+    "halstead_difficulty": [-0.0025, 0, 1],
+    "halstead_effort": [-0.0000000004, 0, 1],
+    "halstead_bugs": [-1, 0, 1],
+    "halstead_time": [-0.00001111111111, 0, 1],
+    "maintainabilityIndexClassicRaw": [-0.00003419855682, 0.01169590643, 0]
+}
